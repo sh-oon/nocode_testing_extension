@@ -41,7 +41,7 @@
     "@like-cake/tsconfig": "*",
     "@types/node": "^25",
     "tsup": "~8.5.0",
-    "tsx": "^4.19.4",
+    "tsx": "^4.23.16",
     "typescript": "~5.9.2",
     "vitest": "^2.0.0"
   }
